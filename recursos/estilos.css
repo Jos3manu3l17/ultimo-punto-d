@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+.logo {
+  width: 50px;
+  height: auto;
+}
+
+h1 {
+  font-size: 40px;
+  font-family: "Epunda Slab", serif;
+  font-weight: bold;
+  color: rgb(78, 77, 77);
+  word-spacing: 4px;
+}
+
+.header {
+  padding: 20px 50px;
+  background: #f4f9fd;
+  overflow: hidden;
+  text-align: justify;
+  position: relative;
+}
+
+.logo {
+  display: inline-block;
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+.logo img {
+  height: 30px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.nav {
+  vertical-align: middle;
+  text-align: right;
+  position: absolute;
+  right: 0;
+  top: 0;
+  margin-top: 65px;
+  margin-right: 300px;
+}
+
+.nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 50px 80px;
+  background: #f4f9fd;
+  font-family: Arial, sans-serif;
+  text-align: left;
+}
+
+.hero-text {
+  display: inline-block;
+  width: 40%;
+  vertical-align: middle;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  color: #6c757d;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.hero-text .btn {
+  background: #4db8ff;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-img {
+  display: inline-block;
+  width: 45%;
+  vertical-align: middle;
+  text-align: center;
+  position: relative;
+  left: -50px;
+}
+
+.hero-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.nav {
+  float: right;
+}
+
+.nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #6c757d;
+  font-size: 20px;
+}
+
+.nav .btn {
+  background: #4db8ff;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  line-height: normal;
+  cursor: pointer;
+}
